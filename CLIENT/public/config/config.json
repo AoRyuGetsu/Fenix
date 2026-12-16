@@ -1,5 +1,5 @@
 {
-  "apiUrl": "http://localhost:8000",
+  "apiUrl": "https://analiticafenix.dpdns.org/api",
   "logoUrl": "/shared/images/logo-fenix.jpeg",
   "loginLogoUrl": "/shared/images/logo.jpeg",
   "backgroundUrl": "/shared/images/fondo.jpeg"
